@@ -1,0 +1,17 @@
+## Interface: 110200
+## Title: PvP Rank Tracker
+## Notes: Shows PvP ranks next to nameplates and displays personal ratings with community database sharing
+## Author: 0kleoo
+## Version: 1.0.0
+## SavedVariables: PvPRankTrackerDB
+## X-Category: PvP
+## X-Website: https://github.com/0kleoo/PvPRankTracker
+## X-Curse-Project-ID: 
+## X-Wago-ID:
+
+Core_Simple.lua
+RankSystem.lua
+APIIntegration.lua
+CommunityDB.lua
+NameplateHandler.lua
+RatingFrame.lua
